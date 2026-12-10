@@ -1,0 +1,1806 @@
+INSERT INTO robot_commands (rc_command)
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'r' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'v' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'y' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'o' FROM dual
+  UNION ALL
+  SELECT 'g' FROM dual
+;
+COMMIT;
